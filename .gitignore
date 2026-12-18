@@ -5,3 +5,5 @@ __pycache__/
 staticfiles/
 db.sqlite3
 staticfiles/
+__pycache__/
+*.pyc
